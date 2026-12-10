@@ -91,5 +91,7 @@ I tested the system with questions where I knew the correct answer from the pape
 ## 👤 Author
 
 **Balaji Bhookya** · MSc AI in Healthcare, Yuan Ze University, Taiwan
+
 Research: deep learning segmentation of the substantia nigra on neuromelanin MRI
+
 [LinkedIn](https://linkedin.com/in/balaji-rathod-47b510364) · bhukyabalaji174@gmail.com
